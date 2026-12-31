@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/logo.png" alt="DVLD System logo" width="500" />
+
 # DVLD System
 
 Windows desktop software for managing driving license applications, people, and user accounts.
